@@ -1,5 +1,5 @@
 
-# Hi, I'm Viktoria Pyshnova 👋
+# Hi, I'm Viktoria👋
 
 ### UI UX Designer | B2B SaaS, CRM & Dashboard Design | Healthcare SaaS
 
