@@ -3,6 +3,19 @@
 
 ### UI UX Designer | B2B SaaS, CRM & Dashboard Design | Healthcare SaaS
 
+
+<p align="center">
+
+![B2B SaaS](https://img.shields.io/badge/B2B_SaaS-2563EB?style=flat-square)
+![CRM Design](https://img.shields.io/badge/CRM_Design-2563EB?style=flat-square)
+![Analytics Dashboards](https://img.shields.io/badge/Analytics_Dashboards-0891B2?style=flat-square)
+![Healthcare SaaS](https://img.shields.io/badge/Healthcare_SaaS-0D9488?style=flat-square)
+![Figma](https://img.shields.io/badge/Figma-7C3AED?style=flat-square&logo=figma&logoColor=white)
+![Design Systems](https://img.shields.io/badge/Design_Systems-334155?style=flat-square)
+![CRO](https://img.shields.io/badge/CRO-EA580C?style=flat-square)
+
+</p>
+
 I design intuitive, scalable, and data-driven digital products that simplify complex business workflows and connect user needs with business goals.
 
 **5+ years in UX/UI & Product Design | 8+ years in Digital Marketing**
