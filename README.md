@@ -5,7 +5,7 @@
 
 I design intuitive, scalable, and data-driven digital products that simplify complex business workflows and connect user needs with business goals.
 
-**4+ years in UX/UI & Product Design | 8+ years in Digital Marketing**
+**5+ years in UX/UI & Product Design | 8+ years in Digital Marketing**
 
 ---
 
